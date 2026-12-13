@@ -9,7 +9,7 @@ def client():
 def test_health():
     resp = client().get("/health")
     assert resp.status_code == 200
-    assert resp.get_json() == {"status": "okay"}
+    assert resp.get_json() == {"status": "ok"}
 
 
 def test_list_notes():

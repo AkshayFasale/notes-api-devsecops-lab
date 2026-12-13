@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+*.pem
+*.key
+# Terraform state can contain secrets: keep it in a remote backend, never in git
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+reports/
+zap/
